@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galaxy Marketing 5-Year Intelligence Brief — Navigation</title>
+  <meta name="description" content="삼성전자 MX사업부 갤럭시 마케팅 5개년 전략 분석 — Market Intelligence Brief 10개 슬라이드 네비게이션 허브.">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.css">
+  <link rel="stylesheet" href="assets/css/design-tokens.css">
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--color-bg);
+      color: var(--color-fg);
+      font-family: var(--font-family-base);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    .hub {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: var(--space-6) var(--space-5);
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      column-gap: var(--grid-gutter);
+      row-gap: var(--space-5);
+    }
+    .hub__eyebrow {
+      grid-column: 1 / -1;
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+      font-weight: var(--font-weight-medium);
+      font-size: var(--font-size-caption);
+      letter-spacing: var(--tracking-caption);
+      text-transform: uppercase;
+      color: var(--color-gray-500);
+    }
+    .hub__eyebrow .tag { color: var(--color-fg-strong); }
+    .hub__eyebrow .div {
+      display: inline-block;
+      width: 32px;
+      border-top: var(--rule-strong);
+      height: 1px;
+    }
+    .hub__head {
+      grid-column: 1 / span 8;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+    }
+    .hub__head h1 {
+      font-weight: var(--font-weight-black);
+      font-size: 64px;
+      line-height: 0.98;
+      letter-spacing: -0.018em;
+      color: var(--color-fg-strong);
+      margin: 0;
+    }
+    .hub__head h1 em {
+      font-style: normal;
+      font-weight: var(--font-weight-extralight);
+      color: var(--color-gray-500);
+    }
+    .hub__head p {
+      font-weight: var(--font-weight-light);
+      font-size: 18px;
+      line-height: 1.55;
+      color: var(--color-gray-700);
+      margin: 0;
+      max-width: 640px;
+    }
+    .hub__meta {
+      grid-column: 9 / span 4;
+      align-self: end;
+      text-align: right;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .hub__meta .y {
+      font-weight: var(--font-weight-extralight);
+      font-size: 96px;
+      line-height: 0.9;
+      letter-spacing: -0.02em;
+      color: var(--color-fg-strong);
+    }
+    .hub__meta .y .dash { color: var(--color-gray-500); }
+    .hub__meta .label {
+      font-size: var(--font-size-caption);
+      letter-spacing: var(--tracking-caption);
+      text-transform: uppercase;
+      color: var(--color-gray-500);
+    }
+    .hub__rule {
+      grid-column: 1 / -1;
+      border-top: var(--rule-strong);
+      margin-top: var(--space-2);
+    }
+    .hub__deck {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: var(--grid-gutter);
+    }
+    .deck-card {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+      padding: var(--space-3) 0;
+      border-top: var(--rule-soft);
+      text-decoration: none;
+      color: inherit;
+      transition: background 0.18s ease, padding 0.18s ease;
+      min-height: 200px;
+    }
+    .deck-card:hover {
+      background: var(--color-gray-100);
+      padding-left: var(--space-2);
+      padding-right: var(--space-2);
+    }
+    .deck-card__id {
+      font-feature-settings: "tnum" 1, "lnum" 1;
+      font-weight: var(--font-weight-semibold);
+      font-size: 11.5px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--color-fg-strong);
+    }
+    .deck-card__title {
+      font-weight: var(--font-weight-extrabold);
+      font-size: 18px;
+      line-height: 1.18;
+      letter-spacing: -0.005em;
+      color: var(--color-fg-strong);
+      margin: 0;
+    }
+    .deck-card__desc {
+      font-size: 12.5px;
+      line-height: 1.42;
+      color: var(--color-gray-700);
+      margin: 0;
+    }
+    .deck-card__tag {
+      margin-top: auto;
+      font-size: 10.5px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--color-gray-500);
+      border-top: var(--rule-soft);
+      padding-top: var(--space-2);
+    }
+    .deck-card--accent {
+      background: var(--color-ink);
+      color: var(--color-white);
+      padding: var(--space-3);
+      border-top: 1px solid var(--color-black);
+    }
+    .deck-card--accent:hover {
+      background: var(--color-black);
+      padding-left: var(--space-3);
+      padding-right: var(--space-3);
+    }
+    .deck-card--accent .deck-card__id { color: var(--color-gray-300); }
+    .deck-card--accent .deck-card__title { color: var(--color-white); }
+    .deck-card--accent .deck-card__desc { color: var(--color-gray-300); }
+    .deck-card--accent .deck-card__tag {
+      color: var(--color-gray-300);
+      border-top-color: var(--color-gray-700);
+    }
+    .hub__footer {
+      grid-column: 1 / -1;
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: var(--space-3);
+      border-top: var(--rule-strong);
+      padding-top: var(--space-3);
+      font-size: var(--font-size-caption);
+      letter-spacing: var(--tracking-caption);
+      text-transform: uppercase;
+      color: var(--color-gray-500);
+    }
+    .hub__footer .brand {
+      color: var(--color-fg-strong);
+      font-weight: var(--font-weight-semibold);
+    }
+    @media (max-width: 960px) {
+      .hub__head h1 { font-size: 44px; }
+      .hub__meta .y { font-size: 72px; }
+      .hub__deck { grid-template-columns: repeat(2, 1fr); }
+      .hub__head, .hub__meta { grid-column: 1 / -1; text-align: left; align-self: start; }
+    }
+  </style>
+</head>
+<body>
+  <main class="hub">
+
+    <p class="hub__eyebrow">
+      <span class="tag">MARKET INTELLIGENCE BRIEF</span>
+      <span class="div"></span>
+      <span>SAMSUNG · MX DIVISION · 10-SLIDE DECK</span>
+    </p>
+
+    <header class="hub__head">
+      <h1>갤럭시 마케팅<br>5개년 전략 <em>인텔리전스</em></h1>
+      <p>IM의 위기에서 에이전틱 AI의 출범까지 — 삼성전자 MX사업부의 6세대 커뮤니케이션 진화를 시장 관점으로 해부한 10장의 슬라이드 덱. 각 슬라이드를 새 탭에서 열려면 카드 클릭.</p>
+    </header>
+
+    <aside class="hub__meta">
+      <span class="y mono-num">21<span class="dash">—</span>26</span>
+      <span class="label">5 Fiscal Years · 6 S Generations · 10 Slides</span>
+    </aside>
+
+    <div class="hub__rule"></div>
+
+    <nav class="hub__deck" aria-label="슬라이드 덱">
+
+      <a class="deck-card" href="slides/slide-01.html">
+        <span class="deck-card__id">01 · Cover</span>
+        <h2 class="deck-card__title">Market Intelligence Brief</h2>
+        <p class="deck-card__desc">2021–2026 갤럭시 마케팅 5개년 분석의 표지·기준선 설정.</p>
+        <span class="deck-card__tag">Setup</span>
+      </a>
+
+      <a class="deck-card" href="slides/slide-02.html">
+        <span class="deck-card__id">02 · Pivots</span>
+        <h2 class="deck-card__title">3 Strategic Inflections</h2>
+        <p class="deck-card__desc">제조사에서 경험·관계·AI 인프라로의 세 번의 자기재정의.</p>
+        <span class="deck-card__tag">Executive Summary</span>
+      </a>
+
+      <a class="deck-card" href="slides/slide-03.html">
+        <span class="deck-card__id">03 · Context</span>
+        <h2 class="deck-card__title">IM 100兆 Barrier Crisis</h2>
+        <p class="deck-card__desc">S20 흥행 참패와 양면 압박, 그리고 IM→MX 개명의 배경.</p>
+        <span class="deck-card__tag">Market Context 2021</span>
+      </a>
+
+      <a class="deck-card" href="slides/slide-04.html">
+        <span class="deck-card__id">04 · Matrix</span>
+        <h2 class="deck-card__title">Galaxy S Communication Matrix</h2>
+        <p class="deck-card__desc">S21 ‘Everyday Epic’ → S26 ‘Most Intuitive AI Phone Yet’ 6세대 슬로건 축.</p>
+        <span class="deck-card__tag">FY21–FY26</span>
+      </a>
+
+      <a class="deck-card" href="slides/slide-05.html">
+        <span class="deck-card__id">05 · AI Arc</span>
+        <h2 class="deck-card__title">Feature → Companion → Agent</h2>
+        <p class="deck-card__desc">S24의 ‘기능’이 S25의 ‘동반자’를 거쳐 S26의 ‘에이전트’로 격상.</p>
+        <span class="deck-card__tag">AI Inflection</span>
+      </a>
+
+      <a class="deck-card" href="slides/slide-06.html">
+        <span class="deck-card__id">06 · Foldable</span>
+        <h2 class="deck-card__title">Durability → Rebellion → Future</h2>
+        <p class="deck-card__desc">Z 시리즈를 ‘기계’가 아닌 ‘문화적 상징물’로 옮긴 3단계 브랜드 아크.</p>
+        <span class="deck-card__tag">Brand Arc</span>
+      </a>
+
+      <a class="deck-card" href="slides/slide-07.html">
+        <span class="deck-card__id">07 · Collab</span>
+        <h2 class="deck-card__title">Cultural Collab Atlas</h2>
+        <p class="deck-card__desc">한정 에디션·서브컬처·뮤즈·콘텐츠 4개 레인 × 6년 연도별 매핑.</p>
+        <span class="deck-card__tag">Subculture Assets</span>
+      </a>
+
+      <a class="deck-card" href="slides/slide-08.html">
+        <span class="deck-card__id">08 · Olympic</span>
+        <h2 class="deck-card__title">Open Always Wins</h2>
+        <p class="deck-card__desc">파리 빅토리 셀피·밀라노 동계·틱톡숍·AI 위크로 이어진 단일 슬로건 시스템.</p>
+        <span class="deck-card__tag">Olympic × Commerce</span>
+      </a>
+
+      <a class="deck-card" href="slides/slide-09.html">
+        <span class="deck-card__id">09 · Planet</span>
+        <h2 class="deck-card__title">Galaxy for the Planet</h2>
+        <p class="deck-card__desc">2025 5년 약정 만기 결산과 2030 모듈 의무·AI 탄소 제로 팩토리 로드맵.</p>
+        <span class="deck-card__tag">Sustainability</span>
+      </a>
+
+      <a class="deck-card deck-card--accent" href="slides/slide-10.html">
+        <span class="deck-card__id">10 · 2026 H2</span>
+        <h2 class="deck-card__title">Fold8 · Tri-Fold · Glasses</h2>
+        <p class="deck-card__desc">애플 폴더블 첫 진입과 메타 AR 가속의 듀얼 전선에 대한 갤럭시의 응답 카드.</p>
+        <span class="deck-card__tag">Next Lineup</span>
+      </a>
+
+    </nav>
+
+    <footer class="hub__footer">
+      <span><span class="brand">MK STYLE</span> · MARKET INTELLIGENCE</span>
+      <span>Published 2026 · Samsung Electronics MX Division Analysis</span>
+    </footer>
+
+  </main>
+</body>
+</html>

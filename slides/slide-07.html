@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>07 — Cultural Collab Atlas / Galaxy Z Subculture Assets</title>
+  <meta name="description" content="갤럭시 Z 시리즈 5년간의 문화 컬래버 자산을 패션·서브컬처·아티스트·콘텐츠 4개 레인으로 매핑.">
+  <meta property="og:title" content="Cultural Collab Atlas — Galaxy Z 2021–2026">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.css">
+  <link rel="stylesheet" href="../assets/css/slides.css">
+  <style>
+    .atlas-slide { grid-template-rows: auto auto auto 1fr auto; }
+    .atlas-slide__title {
+      grid-column: 1 / span 8;
+      grid-row: 2 / span 1;
+      margin-top: var(--space-6);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+    }
+    .atlas-slide__title h2 {
+      font-weight: var(--font-weight-extrabold);
+      font-size: 48px;
+      letter-spacing: -0.012em;
+      line-height: 1.04;
+      color: var(--color-fg-strong);
+      margin: 0;
+    }
+    .atlas-slide__title p {
+      font-weight: var(--font-weight-light);
+      font-size: 17px;
+      line-height: 1.5;
+      color: var(--color-gray-700);
+      margin: 0;
+      max-width: 700px;
+    }
+    .atlas-slide__legend {
+      grid-column: 9 / span 4;
+      grid-row: 2 / span 1;
+      margin-top: var(--space-6);
+      align-self: start;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      border-top: var(--rule-strong);
+      padding-top: var(--space-3);
+      text-align: right;
+    }
+    .atlas-slide__legend .label {
+      font-size: var(--font-size-caption);
+      letter-spacing: var(--tracking-caption);
+      text-transform: uppercase;
+      color: var(--color-gray-500);
+    }
+    .atlas-slide__legend .value {
+      font-weight: var(--font-weight-semibold);
+      font-size: 14px;
+      color: var(--color-fg-strong);
+    }
+    .atlas-slide__legend .pills {
+      margin-top: var(--space-2);
+      display: flex;
+      gap: 4px;
+      justify-content: flex-end;
+      flex-wrap: wrap;
+    }
+    .atlas-slide__legend .pill {
+      display: inline-block;
+      padding: 1px 6px;
+      border: var(--rule-strong);
+      font-size: 10.5px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--color-fg-strong);
+      font-weight: var(--font-weight-semibold);
+    }
+    .atlas-yearaxis {
+      grid-column: 1 / -1;
+      grid-row: 3 / span 1;
+      margin-top: var(--space-5);
+      align-self: start;
+      display: grid;
+      grid-template-columns: 180px repeat(6, 1fr);
+      align-items: end;
+      border-top: var(--rule-soft);
+      border-bottom: var(--rule-strong);
+      padding: var(--space-2) 0;
+    }
+    .atlas-yearaxis .axis-h {
+      font-size: 11px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--color-gray-500);
+      font-weight: var(--font-weight-medium);
+    }
+    .atlas-yearaxis .axis-y {
+      font-feature-settings: "tnum" 1, "lnum" 1;
+      font-size: 13.5px;
+      color: var(--color-fg-strong);
+      font-weight: var(--font-weight-semibold);
+      letter-spacing: 0;
+    }
+    .atlas-grid {
+      grid-column: 1 / -1;
+      grid-row: 4 / span 1;
+      align-self: stretch;
+      display: grid;
+      grid-template-columns: 180px repeat(6, 1fr);
+      grid-auto-rows: 1fr;
+      border-bottom: var(--rule-soft);
+    }
+    .atlas-lane {
+      display: contents;
+    }
+    .atlas-lane__label {
+      padding: var(--space-3) var(--space-3) var(--space-3) 0;
+      border-top: var(--rule-divider);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      justify-content: center;
+    }
+    .atlas-lane__cell {
+      padding: var(--space-3) var(--space-3) var(--space-3) 0;
+      border-top: var(--rule-divider);
+      border-left: var(--rule-divider);
+      font-size: 11.5px;
+      line-height: 1.35;
+      color: var(--color-gray-700);
+      padding-left: var(--space-2);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .atlas-lane__cell.is-empty { color: var(--color-gray-300); }
+    .atlas-lane__cell b {
+      color: var(--color-fg-strong);
+      font-weight: var(--font-weight-semibold);
+      font-size: 12.5px;
+      letter-spacing: -0.005em;
+    }
+    .atlas-lane__cell .sub {
+      color: var(--color-gray-500);
+      font-size: 10.5px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-top: 1px;
+    }
+    .atlas-lane__label .name {
+      font-weight: var(--font-weight-bold);
+      font-size: 16px;
+      color: var(--color-fg-strong);
+      letter-spacing: -0.005em;
+    }
+    .atlas-lane__label .tag {
+      font-size: 11px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--color-gray-500);
+      font-weight: var(--font-weight-medium);
+    }
+    .atlas-yearaxis .axis-h, .atlas-yearaxis .axis-y { padding-left: var(--space-2); }
+    .atlas-yearaxis > div:first-child { padding-left: 0; }
+  </style>
+</head>
+<body>
+  <div class="stage">
+    <section class="slide atlas-slide" aria-label="Cultural Collab Atlas">
+      <p class="slide__eyebrow"><span class="tag">CULTURAL COLLAB ATLAS</span><span class="div"></span><span>GALAXY Z · 4 LANES × 6 YEARS</span></p>
+      <p class="slide__page">No. <b>07</b> / 10</p>
+
+      <header class="atlas-slide__title">
+        <h2>한정 에디션·서브컬처·뮤즈·콘텐츠 —<br>네 개 레인이 한 화면에서 만난다.</h2>
+        <p>Z 시리즈 마케팅 자산을 패션 컬래버·서브컬처·뮤즈/아티스트·캠페인 콘텐츠 네 줄로 분리해 연도별로 매핑하면, 2023~24년 ‘반란기’에 자산 밀도가 폭증하고 2025~26년 ‘리더십기’에 자산 무게가 미국 시장과 차세대 폼팩터로 이동한다.</p>
+      </header>
+
+      <aside class="atlas-slide__legend">
+        <span class="label">Reading Lens</span>
+        <span class="value">Fashion · Subculture · Muse · Content</span>
+        <span class="label" style="margin-top:6px;">Lane Tags</span>
+        <span class="pills">
+          <span class="pill">FSN</span>
+          <span class="pill">SUB</span>
+          <span class="pill">MUSE</span>
+          <span class="pill">CNT</span>
+        </span>
+      </aside>
+
+      <nav class="atlas-yearaxis" aria-label="연도 축">
+        <div class="axis-h">Lane · Year →</div>
+        <div class="axis-y">2021</div>
+        <div class="axis-y">2022</div>
+        <div class="axis-y">2023</div>
+        <div class="axis-y">2024</div>
+        <div class="axis-y">2025</div>
+        <div class="axis-y">2026</div>
+      </nav>
+
+      <div class="atlas-grid">
+        <div class="atlas-lane">
+          <div class="atlas-lane__label">
+            <span class="tag">Lane 01 · FSN</span>
+            <span class="name">패션 한정 에디션</span>
+          </div>
+          <div class="atlas-lane__cell"><b>Thom Browne</b><span class="sub">Z Flip3 · 완판</span></div>
+          <div class="atlas-lane__cell is-empty">—</div>
+          <div class="atlas-lane__cell"><b>Maison Margiela ①</b><span class="sub">Z Flip5 · 유리 마감</span></div>
+          <div class="atlas-lane__cell"><b>Maison Margiela ②</b><span class="sub">2년 연속 한정판</span></div>
+          <div class="atlas-lane__cell is-empty">—</div>
+          <div class="atlas-lane__cell is-empty">—</div>
+        </div>
+
+        <div class="atlas-lane">
+          <div class="atlas-lane__label">
+            <span class="tag">Lane 02 · SUB</span>
+            <span class="name">서브컬처 팬덤</span>
+          </div>
+          <div class="atlas-lane__cell is-empty">—</div>
+          <div class="atlas-lane__cell"><b>Foldable OOH</b><span class="sub">브라질 시계탑·브뤼셀 의자</span></div>
+          <div class="atlas-lane__cell"><b>Flip Thinker · Stickyline</b><span class="sub">베트남 Gen Z · 홍콩 페이퍼아트</span></div>
+          <div class="atlas-lane__cell"><b>Square Marigny</b><span class="sub">파리 NYFW 힙합 크루</span></div>
+          <div class="atlas-lane__cell"><b>Unfold Ultra</b><span class="sub">브루클린 언팩 무대</span></div>
+          <div class="atlas-lane__cell"><b>Tri-Fold Reveal</b><span class="sub">미래 폼팩터 단독 공개</span></div>
+        </div>
+
+        <div class="atlas-lane">
+          <div class="atlas-lane__label">
+            <span class="tag">Lane 03 · MUSE</span>
+            <span class="name">뮤즈 · 아티스트</span>
+          </div>
+          <div class="atlas-lane__cell is-empty">—</div>
+          <div class="atlas-lane__cell is-empty">—</div>
+          <div class="atlas-lane__cell is-empty">—</div>
+          <div class="atlas-lane__cell is-empty">—</div>
+          <div class="atlas-lane__cell"><b>Doechii · Dylan Efron · Jaden Smith</b><span class="sub">Z Fold7 · Audio Eraser</span></div>
+          <div class="atlas-lane__cell"><b>Tom Craig</b><span class="sub">“Capture Less, Live More”</span></div>
+        </div>
+
+        <div class="atlas-lane">
+          <div class="atlas-lane__label">
+            <span class="tag">Lane 04 · CNT</span>
+            <span class="name">캠페인 콘텐츠</span>
+          </div>
+          <div class="atlas-lane__cell"><b>“Simply Bold”</b><span class="sub">신뢰·내구성 소구</span></div>
+          <div class="atlas-lane__cell"><b>McKinney · 제일기획</b><span class="sub">셀피 호기심 유도</span></div>
+          <div class="atlas-lane__cell"><b>‘링’ 패러디</b><span class="sub">2분 공포 영화 문법</span></div>
+          <div class="atlas-lane__cell"><b>Benefit “Flip.Set.Glow.”</b><span class="sub">Olympic Open Always Wins</span></div>
+          <div class="atlas-lane__cell"><b>Generative Edit</b><span class="sub">AI 운용 일상 시연</span></div>
+          <div class="atlas-lane__cell"><b>Now Brief Living</b><span class="sub">에이전틱 AI 라이프 시연</span></div>
+        </div>
+      </div>
+
+      <footer class="slide__footer">
+        <span><span class="brand">MK STYLE</span> · MARKET INTELLIGENCE</span>
+        <span>Source · Samsung Newsroom · Enfnts Terribles · Shorty Awards · BSI Awards</span>
+      </footer>
+    </section>
+  </div>
+</body>
+</html>

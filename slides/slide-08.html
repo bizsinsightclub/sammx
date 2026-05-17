@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>08 — Olympic & Commerce / Open Always Wins</title>
+  <meta name="description" content="2024 파리·2026 밀라노 동계 올림픽 ‘Open Always Wins’ 캠페인과 틱톡숍·AI 위크 — 글로벌 마케팅 듀얼 엔진.">
+  <meta property="og:title" content="Olympic & Commerce — Open Always Wins · AI Week">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.css">
+  <link rel="stylesheet" href="../assets/css/slides.css">
+  <style>
+    .oly-slide { grid-template-rows: auto auto 1fr auto; }
+    .oly-slide__title {
+      grid-column: 1 / span 8;
+      grid-row: 2 / span 1;
+      margin-top: var(--space-6);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+    }
+    .oly-slide__title h2 {
+      font-weight: var(--font-weight-extrabold);
+      font-size: 50px;
+      letter-spacing: -0.012em;
+      line-height: 1.04;
+      color: var(--color-fg-strong);
+      margin: 0;
+    }
+    .oly-slide__title p {
+      font-weight: var(--font-weight-light);
+      font-size: 17px;
+      line-height: 1.5;
+      color: var(--color-gray-700);
+      margin: 0;
+      max-width: 700px;
+    }
+    .oly-slide__quote {
+      grid-column: 9 / span 4;
+      grid-row: 2 / span 1;
+      margin-top: var(--space-6);
+      align-self: start;
+      border-top: var(--rule-strong);
+      padding-top: var(--space-3);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+    }
+    .oly-slide__quote .q-label {
+      font-size: var(--font-size-caption);
+      letter-spacing: var(--tracking-caption);
+      text-transform: uppercase;
+      color: var(--color-gray-500);
+    }
+    .oly-slide__quote .q-body {
+      font-weight: var(--font-weight-bold);
+      font-size: 24px;
+      line-height: 1.18;
+      letter-spacing: -0.01em;
+      color: var(--color-fg-strong);
+    }
+    .oly-slide__quote .q-meta {
+      font-size: 11.5px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--color-gray-500);
+      margin-top: var(--space-1);
+    }
+    .oly-main {
+      grid-column: 1 / -1;
+      grid-row: 3 / span 1;
+      margin-top: var(--space-5);
+      align-self: stretch;
+      display: grid;
+      grid-template-columns: 1.1fr 1.1fr 1fr;
+      gap: var(--space-6);
+    }
+    .oly-card {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+      padding-top: var(--space-3);
+      border-top: var(--rule-strong);
+    }
+    .oly-card__num {
+      font-feature-settings: "tnum" 1, "lnum" 1;
+      font-weight: var(--font-weight-extralight);
+      font-size: 64px;
+      line-height: 1;
+      letter-spacing: -0.02em;
+      color: var(--color-fg);
+    }
+    .oly-card__num small {
+      font-size: 0.28em;
+      letter-spacing: 0.06em;
+      vertical-align: top;
+      color: var(--color-gray-500);
+      margin-left: 6px;
+      text-transform: uppercase;
+      font-weight: var(--font-weight-medium);
+    }
+    .oly-card__series {
+      font-weight: var(--font-weight-semibold);
+      font-size: 14px;
+      color: var(--color-fg-strong);
+    }
+    .oly-card__title {
+      font-weight: var(--font-weight-bold);
+      font-size: 20px;
+      line-height: 1.18;
+      letter-spacing: -0.005em;
+      color: var(--color-fg-strong);
+      padding-top: var(--space-2);
+      border-top: var(--rule-soft);
+    }
+    .oly-card__body {
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--color-gray-700);
+    }
+    .oly-card__list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .oly-card__list li {
+      position: relative;
+      padding-left: 13px;
+      font-size: 12.5px;
+      line-height: 1.4;
+      color: var(--color-gray-700);
+    }
+    .oly-card__list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 8px;
+      width: 6px;
+      border-top: 1px solid var(--color-black);
+    }
+    .oly-card__list li b {
+      color: var(--color-fg-strong);
+      font-weight: var(--font-weight-semibold);
+    }
+    .oly-card__tag {
+      display: inline-block;
+      margin-top: auto;
+      font-size: 11px;
+      font-weight: var(--font-weight-semibold);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--color-fg-strong);
+      border-top: var(--rule-strong);
+      padding-top: var(--space-2);
+    }
+    .oly-card--dark {
+      background: var(--color-ink);
+      color: var(--color-white);
+      padding: var(--space-4);
+      border-top: 1px solid var(--color-black);
+    }
+    .oly-card--dark .oly-card__num { color: var(--color-white); }
+    .oly-card--dark .oly-card__series { color: var(--color-gray-300); }
+    .oly-card--dark .oly-card__title {
+      color: var(--color-white);
+      border-top-color: var(--color-gray-700);
+    }
+    .oly-card--dark .oly-card__body { color: var(--color-gray-300); }
+    .oly-card--dark .oly-card__list li { color: var(--color-gray-300); }
+    .oly-card--dark .oly-card__list li::before { border-top-color: var(--color-white); }
+    .oly-card--dark .oly-card__list li b { color: var(--color-white); }
+    .oly-card--dark .oly-card__tag {
+      color: var(--color-white);
+      border-top-color: var(--color-gray-700);
+    }
+  </style>
+</head>
+<body>
+  <div class="stage">
+    <section class="slide oly-slide" aria-label="Olympic & Commerce">
+      <p class="slide__eyebrow"><span class="tag">OLYMPIC × COMMERCE</span><span class="div"></span><span>OPEN ALWAYS WINS · AI WEEK · 2024–2026</span></p>
+      <p class="slide__page">No. <b>08</b> / 10</p>
+
+      <header class="oly-slide__title">
+        <h2>스포츠와 커머스가<br>같은 슬로건 위에서 합쳐졌다.</h2>
+        <p>‘Open always wins’는 단일 캠페인이 아닌 마케팅 운영 시스템이었다. 파리 빅토리 셀피로 점화된 ‘개방성’ 철학이 밀라노 동계로 이어지고, 같은 ‘개방’ 코드가 틱톡숍·AI 위크 커머스로 확장되며 ‘콘텐츠–상거래’ 듀얼 엔진을 완성했다.</p>
+      </header>
+
+      <aside class="oly-slide__quote" aria-label="Campaign Theme">
+        <span class="q-label">Campaign Theme · 2024–2026</span>
+        <span class="q-body">“Open always wins.”</span>
+        <span class="q-meta">파리 2024 → 밀라노·코르티나 2026 → Samsung AI Week</span>
+      </aside>
+
+      <div class="oly-main">
+        <article class="oly-card">
+          <span class="oly-card__num mono-num">2024<small>PARIS · SUMMER</small></span>
+          <span class="oly-card__series">Olympic Edition · Foldables</span>
+          <h3 class="oly-card__title">시상대 ‘빅토리 셀피’가 만든<br>올림픽 미디어 모먼트.</h3>
+          <p class="oly-card__body">올림픽 사상 최초로 시상대 위 셀카가 공식 무브먼트로 자리. 개방성 철학을 선수 1인칭 다큐 스토리로 풀어냈다.</p>
+          <ul class="oly-card__list">
+            <li><b>Victory Selfie</b> · 공식 폴더블 에디션 활용</li>
+            <li>센강 인근 <b>스퀘어 마리니</b> 브랜드 공간 오픈</li>
+            <li><b>Benefit “Flip. Set. Glow.”</b> 메이크업-플립 크로스오버</li>
+            <li>뉴욕 패션 위크 힙합·서브 아티스트 연대</li>
+          </ul>
+          <span class="oly-card__tag">Lane · Summer Games</span>
+        </article>
+
+        <article class="oly-card">
+          <span class="oly-card__num mono-num">2026<small>MILANO–CORTINA · WINTER</small></span>
+          <span class="oly-card__series">Team Samsung Galaxy</span>
+          <h3 class="oly-card__title">겨울 한계 위에서 이어지는<br>회복탄력성 소셜 스토리.</h3>
+          <p class="oly-card__body">가혹한 기후·자연 한계 속에서 선수들이 서로 ‘용기와 개방’을 교류하도록 유도. 무편집 라이브 다큐가 자산이 됐다.</p>
+          <ul class="oly-card__list">
+            <li><b>Team Samsung Galaxy</b> 윈터 선수 라인업</li>
+            <li>한계 조건 속 <b>회복탄력성·개방성</b> 소셜 캠페인</li>
+            <li>여름 → 겨울로 <b>일관 메시지 이식</b></li>
+            <li>기기 = ‘원초적 연대감 도구’ 포지셔닝 유지</li>
+          </ul>
+          <span class="oly-card__tag">Lane · Winter Games</span>
+        </article>
+
+        <article class="oly-card oly-card--dark">
+          <span class="oly-card__num mono-num">2025<small>TIKTOK · AI WEEK</small></span>
+          <span class="oly-card__series">Commerce Fusion</span>
+          <h3 class="oly-card__title">콘텐츠 슬로건을<br>거래 도착점까지 끌어왔다.</h3>
+          <p class="oly-card__body">2025년 11월 틱톡숍 그랜드 오픈으로 Gen Z 비디오 커머스 경로에 합류, 2026년부터 ‘삼성 위크’를 ‘AI 위크’로 전면 리브랜딩.</p>
+          <ul class="oly-card__list">
+            <li><b>TikTok Shop</b> 공식 그랜드 오픈 (2025·11)</li>
+            <li><b>Samsung AI Week</b> · 연 2회 · <b>58개국</b> 동시 개최</li>
+            <li>“Your Companion to AI Living. The everyday, effortless.”</li>
+            <li><b>SmartThings · Bespoke AI · Mini LED TV</b> 통합 경험</li>
+          </ul>
+          <span class="oly-card__tag">Lane · Commerce Engine</span>
+        </article>
+      </div>
+
+      <footer class="slide__footer">
+        <span><span class="brand">MK STYLE</span> · MARKET INTELLIGENCE</span>
+        <span>Source · Samsung Newsroom · Olympic Rendezvous · MWC 2026 Press Notes</span>
+      </footer>
+    </section>
+  </div>
+</body>
+</html>

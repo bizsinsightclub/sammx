@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>10 — 2026 H2 Lineup / Fold8 · Tri-Fold · Galaxy Glasses</title>
+  <meta name="description" content="2026 하반기 갤럭시 차세대 라인업 — 폴드8 / Fold8 Wide / Tri-Fold / Galaxy Glasses의 시장 포지셔닝.">
+  <meta property="og:title" content="2026 H2 Lineup — Fold8 / Tri-Fold / Glasses">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.css">
+  <link rel="stylesheet" href="../assets/css/slides.css">
+  <style>
+    .next-slide { grid-template-rows: auto auto 1fr auto; }
+    .next-slide__title {
+      grid-column: 1 / span 8;
+      grid-row: 2 / span 1;
+      margin-top: var(--space-6);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+    }
+    .next-slide__title h2 {
+      font-weight: var(--font-weight-extrabold);
+      font-size: 50px;
+      letter-spacing: -0.012em;
+      line-height: 1.04;
+      color: var(--color-fg-strong);
+      margin: 0;
+    }
+    .next-slide__title p {
+      font-weight: var(--font-weight-light);
+      font-size: 17px;
+      line-height: 1.5;
+      color: var(--color-gray-700);
+      margin: 0;
+      max-width: 700px;
+    }
+    .next-slide__threat {
+      grid-column: 9 / span 4;
+      grid-row: 2 / span 1;
+      margin-top: var(--space-6);
+      align-self: start;
+      border-top: var(--rule-strong);
+      padding-top: var(--space-3);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+    }
+    .next-slide__threat .label {
+      font-size: var(--font-size-caption);
+      letter-spacing: var(--tracking-caption);
+      text-transform: uppercase;
+      color: var(--color-gray-500);
+    }
+    .next-slide__threat .head {
+      font-weight: var(--font-weight-bold);
+      font-size: 18px;
+      line-height: 1.25;
+      letter-spacing: -0.005em;
+      color: var(--color-fg-strong);
+    }
+    .next-slide__threat .body {
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: var(--color-gray-700);
+    }
+    .next-slide__threat .vs {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: var(--rule-soft);
+      padding-top: var(--space-2);
+      margin-top: 4px;
+    }
+    .next-slide__threat .vs span {
+      font-size: 11.5px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--color-fg-strong);
+      font-weight: var(--font-weight-semibold);
+    }
+    .next-slide__threat .vs em {
+      font-style: normal;
+      font-size: 14px;
+      color: var(--color-gray-500);
+      font-weight: var(--font-weight-light);
+    }
+    .next-grid {
+      grid-column: 1 / -1;
+      grid-row: 3 / span 1;
+      align-self: stretch;
+      margin-top: var(--space-5);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: var(--space-5);
+    }
+    .next-card {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+      padding-top: var(--space-3);
+      border-top: var(--rule-strong);
+    }
+    .next-card__id {
+      font-feature-settings: "tnum" 1, "lnum" 1;
+      font-weight: var(--font-weight-semibold);
+      font-size: 11.5px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--color-fg-strong);
+    }
+    .next-card__name {
+      font-weight: var(--font-weight-extrabold);
+      font-size: 22px;
+      line-height: 1.12;
+      letter-spacing: -0.01em;
+      color: var(--color-fg-strong);
+      margin-top: 2px;
+    }
+    .next-card__name small {
+      display: block;
+      font-weight: var(--font-weight-light);
+      font-size: 12px;
+      color: var(--color-gray-500);
+      letter-spacing: 0.02em;
+      margin-top: 4px;
+    }
+    .next-card__role {
+      font-size: 11.5px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--color-gray-500);
+      padding-top: var(--space-2);
+      border-top: var(--rule-soft);
+    }
+    .next-card__pitch {
+      font-weight: var(--font-weight-semibold);
+      font-size: 14.5px;
+      line-height: 1.35;
+      color: var(--color-fg-strong);
+      letter-spacing: -0.005em;
+    }
+    .next-card__list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .next-card__list li {
+      position: relative;
+      padding-left: 12px;
+      font-size: 12px;
+      line-height: 1.4;
+      color: var(--color-gray-700);
+    }
+    .next-card__list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 8px;
+      width: 6px;
+      border-top: 1px solid var(--color-black);
+    }
+    .next-card__list li b {
+      color: var(--color-fg-strong);
+      font-weight: var(--font-weight-semibold);
+    }
+    .next-card__rival {
+      margin-top: auto;
+      font-size: 11px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--color-gray-500);
+      border-top: var(--rule-strong);
+      padding-top: var(--space-2);
+    }
+    .next-card__rival b {
+      color: var(--color-fg-strong);
+      font-weight: var(--font-weight-semibold);
+    }
+    .next-card--accent {
+      background: var(--color-ink);
+      color: var(--color-white);
+      padding: var(--space-4);
+      border-top: 1px solid var(--color-black);
+    }
+    .next-card--accent .next-card__id { color: var(--color-gray-300); }
+    .next-card--accent .next-card__name { color: var(--color-white); }
+    .next-card--accent .next-card__name small { color: var(--color-gray-300); }
+    .next-card--accent .next-card__role {
+      color: var(--color-gray-300);
+      border-top-color: var(--color-gray-700);
+    }
+    .next-card--accent .next-card__pitch { color: var(--color-white); }
+    .next-card--accent .next-card__list li { color: var(--color-gray-300); }
+    .next-card--accent .next-card__list li::before { border-top-color: var(--color-white); }
+    .next-card--accent .next-card__list li b { color: var(--color-white); }
+    .next-card--accent .next-card__rival {
+      color: var(--color-gray-300);
+      border-top-color: var(--color-gray-700);
+    }
+    .next-card--accent .next-card__rival b { color: var(--color-white); }
+  </style>
+</head>
+<body>
+  <div class="stage">
+    <section class="slide next-slide" aria-label="2026 H2 Lineup">
+      <p class="slide__eyebrow"><span class="tag">2026 H2 · NEXT LINEUP</span><span class="div"></span><span>FOLD8 · TRI-FOLD · GALAXY GLASSES</span></p>
+      <p class="slide__page">No. <b>10</b> / 10</p>
+
+      <header class="next-slide__title">
+        <h2>애플이 폴더블에 첫 발을 들이는 해,<br>갤럭시는 ‘카테고리 정의자’ 위치를 굳힌다.</h2>
+        <p>2026년 하반기 라인업은 단일 디바이스가 아니라 ‘폼팩터 전쟁 × 에코시스템 확장’ 듀얼 카드다. Fold8·Fold8 Wide로 애플 광폭 진입에 정면 대응, Tri-Fold로 격차 시연, Galaxy Glasses로 일상 내재형 AR에 메타와 맞붙는다.</p>
+      </header>
+
+      <aside class="next-slide__threat" aria-label="Competitive Threat">
+        <span class="label">Competitive Threat · 2026</span>
+        <span class="head">애플의 폴더블 첫 진입 · 메타의 AI 글래스 가속</span>
+        <span class="body">갤럭시는 ‘5년 누적된 폴드 학습’과 ‘갤럭시 에코시스템 자산’으로 두 전선에 동시 응답해야 하는 분기점에 들어선다.</span>
+        <div class="vs">
+          <span>Apple Foldable</span><em>vs</em><span>Z Fold8 · Wide</span>
+        </div>
+        <div class="vs">
+          <span>Meta AI Glasses</span><em>vs</em><span>Galaxy Glasses</span>
+        </div>
+      </aside>
+
+      <div class="next-grid">
+        <article class="next-card">
+          <span class="next-card__id">01 · Summer Unpacked</span>
+          <h3 class="next-card__name">Galaxy Z Fold 8<small>2026 여름 Unpacked 예정</small></h3>
+          <span class="next-card__role">Premium Foldable · Vertical Defense</span>
+          <p class="next-card__pitch">초슬림·주름 제로화 정통 폴드 라인의 7년 차 완성형.</p>
+          <ul class="next-card__list">
+            <li><b>5,000mAh</b> 대용량 배터리</li>
+            <li><b>45W 고속 충전</b> 지원</li>
+            <li>흰지 주름 <b>제로화</b>·초슬림 목표</li>
+            <li>차세대 Galaxy AI 통합</li>
+          </ul>
+          <span class="next-card__rival">Defends Against · <b>Apple Foldable iPhone 1st-gen</b></span>
+        </article>
+
+        <article class="next-card">
+          <span class="next-card__id">02 · Summer Unpacked</span>
+          <h3 class="next-card__name">Z Fold 8 Wide<small>iPad mini 휴대 경험 흡수</small></h3>
+          <span class="next-card__role">Wide Form Factor · 4:3 Tablet-Phone</span>
+          <p class="next-card__pitch">짧고 넓은 4:3 비율로 ‘태블릿 미니’ 영역을 정면 흡수.</p>
+          <ul class="next-card__list">
+            <li>커버 <b>5.4″</b> · 메인 <b>7.6″ (4:3)</b></li>
+            <li><b>Snapdragon 8 Elite</b> 탑재</li>
+            <li>광폭 화면 콘텐츠·생산성 소구</li>
+            <li>애플 폴더블 광폭 비율에 정면 대응</li>
+          </ul>
+          <span class="next-card__rival">Attacks · <b>iPad mini · Apple Foldable Wide</b></span>
+        </article>
+
+        <article class="next-card">
+          <span class="next-card__id">03 · Already Revealed</span>
+          <h3 class="next-card__name">Galaxy Z Tri-Fold<small>2025 브루클린 단독 공개</small></h3>
+          <span class="next-card__role">Form-Factor Leadership Showcase</span>
+          <p class="next-card__pitch">업계 최초 10인치 커버 화면·다각도 변칙 오픈 시그널.</p>
+          <ul class="next-card__list">
+            <li>업계 최초 <b>10″급 커버 디스플레이</b></li>
+            <li>3중 폴딩 폼팩터 · 다각도 변칙 오픈</li>
+            <li>변칙 오픈 감지 <b>진동 경고음</b> 송출</li>
+            <li>‘하드웨어 미학 극치’ 직관 상기</li>
+          </ul>
+          <span class="next-card__rival">Signals · <b>Category-Defining Reference</b></span>
+        </article>
+
+        <article class="next-card next-card--accent">
+          <span class="next-card__id">04 · 2026 H2</span>
+          <h3 class="next-card__name">Galaxy Glasses<small>2026 하반기 출시 예정</small></h3>
+          <span class="next-card__role">Wearable XR · Ecosystem Anchor</span>
+          <p class="next-card__pitch">단말기 단독이 아닌 ‘초연결 라이프스타일’ 진입점.</p>
+          <ul class="next-card__list">
+            <li>구글-퀄컴 연대 <b>Android XR</b> 탑재</li>
+            <li>지능형 <b>음성·시각 비서</b> 내장</li>
+            <li>스마트폰·워치·태블릿·가전·자동차 연결</li>
+            <li>일상 내재형 AI 비주얼 디바이스 포지셔닝</li>
+          </ul>
+          <span class="next-card__rival">Rival · <b>Meta AI Glasses</b></span>
+        </article>
+      </div>
+
+      <footer class="slide__footer">
+        <span><span class="brand">MK STYLE</span> · MARKET INTELLIGENCE</span>
+        <span>Source · Samsung Newsroom · PhoneArena · Android Central · MWC 2026</span>
+      </footer>
+    </section>
+  </div>
+</body>
+</html>

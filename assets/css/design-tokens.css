@@ -1,0 +1,305 @@
+/* =====================================================================
+   design-tokens.css
+   Single Source of Truth: C:\pjt\funtime\design.md  (Swiss Minimalism)
+   적용 대상: 삼성전자 MX사업부 갤럭시 마케팅 5개년 전략 분석 슬라이드
+   ---------------------------------------------------------------------
+   pt → px 환산: 1pt = 1.3333px  (96 DPI 기준)
+   슬라이드 16:9, 1280 × 720 px  (13.333" × 7.5")
+   ===================================================================== */
+
+:root {
+
+  /* -------------------------------------------------------------------
+     1) COLOR PALETTE  ─ 7색 제한, 액센트 추가 금지
+     ------------------------------------------------------------------- */
+  --color-black:     #000000;   /* 하드 강조, 큰 헤드라인, 굵은 룰 */
+  --color-ink:       #1A1A1A;   /* 본문 텍스트 (순흑보다 약간 부드러움) */
+  --color-gray-700:  #404040;   /* 부제목, 강한 메타 */
+  --color-gray-500:  #7F7F7F;   /* 메타 텍스트, 캡션 */
+  --color-gray-300:  #BFBFBF;   /* 보조 룰, 비활성 */
+  --color-gray-100:  #E5E5E5;   /* 얇은 분할선, 표 보더 */
+  --color-gray-050:  #F4F4F4;   /* 표 zebra·사이드바 배경 (소량 허용) */
+  --color-white:     #FFFFFF;   /* 배경(기본), 어두운 배경 위 텍스트 */
+
+  /* 의미 기반 alias */
+  --color-bg:           var(--color-white);
+  --color-bg-soft:      var(--color-gray-050);
+  --color-bg-invert:    var(--color-black);
+  --color-fg:           var(--color-ink);
+  --color-fg-strong:    var(--color-black);
+  --color-fg-muted:     var(--color-gray-500);
+  --color-fg-faint:     var(--color-gray-300);
+  --color-fg-onInvert:  var(--color-white);
+  --color-rule-strong:  var(--color-black);
+  --color-rule-soft:    var(--color-gray-300);
+  --color-divider:      var(--color-gray-100);
+  --color-data-primary: var(--color-black);
+
+  /* -------------------------------------------------------------------
+     2) TYPOGRAPHY  ─ Pretendard 패밀리 단일
+     ------------------------------------------------------------------- */
+  --font-family-base:
+      "Pretendard", "Pretendard Variable",
+      -apple-system, BlinkMacSystemFont,
+      "Helvetica Neue", Arial, sans-serif;
+  --font-family-mono:
+      "JetBrains Mono", "SF Mono", "Roboto Mono",
+      Consolas, Menlo, monospace;
+
+  /* weight 토큰 (font-bold 금지, 각 weight는 PostScript family로 매칭) */
+  --font-weight-black:      900;  /* Pretendard Black      */
+  --font-weight-extrabold:  800;  /* Pretendard ExtraBold  */
+  --font-weight-bold:       700;
+  --font-weight-semibold:   600;  /* Pretendard SemiBold   */
+  --font-weight-medium:     500;  /* Pretendard Medium     */
+  --font-weight-regular:    400;  /* Pretendard Regular    */
+  --font-weight-light:      300;  /* Pretendard Light      */
+  --font-weight-extralight: 200;  /* Pretendard ExtraLight */
+
+  /* size — design.md 의 pt 중앙치를 px 로 환산 */
+  --font-size-display:    88px;   /* 66pt  : 커버 메인 타이틀 (60–72pt) */
+  --font-size-numeral-xl: 280px;  /* 210pt : 간지 거대 숫자 (180–240pt) */
+  --font-size-numeral-lg: 160px;  /* 120pt : 본문 슬라이드 KPI 숫자 */
+  --font-size-numeral-md:  88px;  /*  66pt : 보조 KPI 숫자 */
+  --font-size-h1:          56px;  /*  42pt : 간지 타이틀 (40–44pt) */
+  --font-size-h2:          36px;  /*  27pt : 본문 슬라이드 타이틀 (26–28pt) */
+  --font-size-h3:          25px;  /*  19pt : 단락 제목 (18–20pt) */
+  --font-size-body:        19px;  /*  14pt : 본문 */
+  --font-size-body-sm:     16px;  /*  12pt : 표 셀, dense 본문 */
+  --font-size-caption:     13px;  /*  9.5pt: 메타·아이브로우·페이지번호 */
+  --font-size-subtitle:    28px;  /*  21pt : 커버 서브타이틀 (20–22pt) */
+
+  /* letter-spacing (em 단위) */
+  --tracking-display:  -0.01em;   /* -1% */
+  --tracking-numeral:  -0.02em;   /* -2% */
+  --tracking-h1:       -0.01em;   /* -1% */
+  --tracking-h2:        0;
+  --tracking-h3:        0;
+  --tracking-body:      0;
+  --tracking-caption:   0.04em;   /* +4% (uppercase 전용) */
+
+  /* line-height */
+  --leading-tight:   1.0;
+  --leading-head:    1.05;
+  --leading-body:    1.4;
+  --leading-caption: 1.2;
+
+  /* -------------------------------------------------------------------
+     3) LAYOUT  ─ 16:9, 1280 × 720 px
+     ------------------------------------------------------------------- */
+  --slide-width:    1280px;
+  --slide-height:    720px;
+  --slide-ratio:   calc(720 / 1280);   /* 0.5625 */
+
+  --margin-x:        58px;   /* 0.6" */
+  --margin-y:        48px;   /* 0.5" */
+  --content-width: 1164px;   /* slide-width  - 2*margin-x */
+  --content-height: 624px;   /* slide-height - 2*margin-y */
+
+  --grid-columns:  12;
+  --grid-gutter:   24px;
+  --grid-col:      calc((var(--content-width) - (var(--grid-columns) - 1) * var(--grid-gutter)) / var(--grid-columns));
+  /* = 73px */
+
+  /* -------------------------------------------------------------------
+     4) RULES  ─ 가로 선은 두 종류만 (strong / soft)
+     ------------------------------------------------------------------- */
+  --rule-thickness-strong: 1px;   /* 0.8pt ≈ 1px */
+  --rule-thickness-soft:   1px;   /* 0.5pt ≈ 0.7px */
+  --rule-strong:  var(--rule-thickness-strong) solid var(--color-rule-strong);
+  --rule-soft:    var(--rule-thickness-soft)   solid var(--color-rule-soft);
+  --rule-divider: 1px solid var(--color-divider);
+
+  /* -------------------------------------------------------------------
+     5) SHAPE  ─ 둥근 모서리·그림자 금지
+     ------------------------------------------------------------------- */
+  --radius:  0;
+  --shadow:  none;
+
+  /* -------------------------------------------------------------------
+     6) SPACING SCALE  ─ 8px 베이스
+     ------------------------------------------------------------------- */
+  --space-1:   4px;
+  --space-2:   8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  24px;
+  --space-6:  32px;
+  --space-7:  48px;
+  --space-8:  64px;
+  --space-9:  96px;
+  --space-10:128px;
+
+  /* -------------------------------------------------------------------
+     7) MOTION  ─ 진입/페이드 최소만, 장식 금지
+     ------------------------------------------------------------------- */
+  --duration-fast:    120ms;
+  --duration-base:    200ms;
+  --duration-slow:    320ms;
+  --easing-standard:  cubic-bezier(0.2, 0, 0, 1);
+  --easing-emphasis:  cubic-bezier(0.3, 0, 0, 1);
+
+  /* -------------------------------------------------------------------
+     8) Z-INDEX
+     ------------------------------------------------------------------- */
+  --z-base:    1;
+  --z-rule:   10;
+  --z-meta:   20;
+  --z-nav:   100;
+  --z-modal: 500;
+
+  /* -------------------------------------------------------------------
+     9) DATA-VIZ  ─ 단일 색조 (흑/회색)
+        Galaxy 5개년 전략의 정량 데이터 시각화 표준
+     ------------------------------------------------------------------- */
+  --chart-bar-thickness: 19px;            /* ≥ 14pt */
+  --chart-bar-gap:       8px;
+  --chart-gridline:      var(--color-gray-100);
+  --chart-axis:          var(--color-gray-500);
+  --chart-axis-label:    var(--color-gray-700);
+  --chart-tick:          12px;
+  --chart-series-1:      var(--color-black);    /* primary */
+  --chart-series-2:      var(--color-gray-500); /* secondary */
+  --chart-series-3:      var(--color-gray-300); /* tertiary */
+  --chart-series-bg:     var(--color-gray-100); /* background bar */
+  --chart-marker:        4px;
+  --chart-stroke:        1.5px;
+
+  /* -------------------------------------------------------------------
+    10) TABLE  ─ Market Intelligence 비교표/매트릭스 표준
+     ------------------------------------------------------------------- */
+  --table-cell-pad-y:    10px;
+  --table-cell-pad-x:    14px;
+  --table-head-bg:       var(--color-bg);
+  --table-head-fg:       var(--color-fg-strong);
+  --table-row-zebra:     var(--color-gray-050);
+  --table-border:        var(--rule-soft);
+  --table-border-strong: var(--rule-strong);
+}
+
+/* =====================================================================
+   utility text classes  ─ 토큰을 그대로 적용한 표준 타입 스케일
+   ===================================================================== */
+.t-display {
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-black);
+  font-size:   var(--font-size-display);
+  letter-spacing: var(--tracking-display);
+  line-height: var(--leading-head);
+  color: var(--color-fg-strong);
+}
+.t-numeral-xl {
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-extralight);
+  font-size:   var(--font-size-numeral-xl);
+  letter-spacing: var(--tracking-numeral);
+  line-height: var(--leading-tight);
+  color: var(--color-fg);
+}
+.t-numeral-lg {
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-extralight);
+  font-size:   var(--font-size-numeral-lg);
+  letter-spacing: var(--tracking-numeral);
+  line-height: var(--leading-tight);
+  color: var(--color-fg-strong);
+}
+.t-numeral-md {
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-light);
+  font-size:   var(--font-size-numeral-md);
+  letter-spacing: var(--tracking-numeral);
+  line-height: var(--leading-tight);
+  color: var(--color-fg-strong);
+}
+.t-h1 {
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-extrabold);
+  font-size:   var(--font-size-h1);
+  letter-spacing: var(--tracking-h1);
+  line-height: var(--leading-head);
+  color: var(--color-fg-strong);
+}
+.t-h2 {
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-semibold);
+  font-size:   var(--font-size-h2);
+  letter-spacing: var(--tracking-h2);
+  line-height: var(--leading-head);
+  color: var(--color-fg-strong);
+}
+.t-h3 {
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-medium);
+  font-size:   var(--font-size-h3);
+  line-height: var(--leading-head);
+  color: var(--color-fg);
+}
+.t-body {
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-regular);
+  font-size:   var(--font-size-body);
+  line-height: var(--leading-body);
+  color: var(--color-fg);
+}
+.t-body-sm {
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-regular);
+  font-size:   var(--font-size-body-sm);
+  line-height: var(--leading-body);
+  color: var(--color-fg);
+}
+.t-subtitle {
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-light);
+  font-size:   var(--font-size-subtitle);
+  line-height: var(--leading-body);
+  color: var(--color-gray-700);
+}
+.t-caption,
+.t-eyebrow {
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-medium);
+  font-size:   var(--font-size-caption);
+  letter-spacing: var(--tracking-caption);
+  line-height: var(--leading-caption);
+  text-transform: uppercase;
+  color: var(--color-gray-500);
+}
+.t-mono {
+  font-family: var(--font-family-mono);
+  font-weight: var(--font-weight-regular);
+  font-size:   var(--font-size-body-sm);
+  line-height: var(--leading-body);
+  color: var(--color-fg);
+}
+
+/* =====================================================================
+   primitives  ─ 스위스 미니멀리즘 보호 가드
+   ===================================================================== */
+*, *::before, *::after { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--color-bg);
+  color: var(--color-fg);
+}
+body {
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-regular);
+  font-size:   var(--font-size-body);
+  line-height: var(--leading-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-feature-settings: "tnum" 1, "ss01" 1;
+}
+
+/* 디자인 규칙: 본문/타이틀 가운데 정렬 금지 */
+.slide h1, .slide h2, .slide h3, .slide p, .slide li { text-align: left; }
+
+/* 디자인 규칙: 둥근 모서리·그림자 금지 (전 슬라이드 자식까지 강제) */
+.slide, .slide * { border-radius: var(--radius); box-shadow: var(--shadow); }
+
+/* 숫자 정렬: 표/차트 라벨은 tabular figures 사용 */
+.num, table td, table th { font-variant-numeric: tabular-nums; }

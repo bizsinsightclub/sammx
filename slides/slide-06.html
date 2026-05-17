@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>06 — Foldable Brand Arc / Durability → Rebellion → Future</title>
+  <meta name="description" content="갤럭시 Z 시리즈 5개년 — 내구성 신뢰 마케팅에서 반란 팬덤·미래 폼팩터 리더십까지의 3단계 진화.">
+  <meta property="og:title" content="Foldable Brand Arc — Galaxy Z 2021–2026">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.css">
+  <link rel="stylesheet" href="../assets/css/slides.css">
+  <style>
+    .fold-slide { grid-template-rows: auto auto auto 1fr auto; }
+    .fold-slide__title {
+      grid-column: 1 / span 8;
+      grid-row: 2 / span 1;
+      margin-top: var(--space-6);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+    }
+    .fold-slide__title h2 {
+      font-weight: var(--font-weight-extrabold);
+      font-size: 50px;
+      letter-spacing: -0.012em;
+      line-height: 1.04;
+      color: var(--color-fg-strong);
+      margin: 0;
+    }
+    .fold-slide__title p {
+      font-weight: var(--font-weight-light);
+      font-size: 18px;
+      line-height: 1.5;
+      color: var(--color-gray-700);
+      margin: 0;
+      max-width: 700px;
+    }
+    .fold-slide__kpis {
+      grid-column: 9 / span 4;
+      grid-row: 2 / span 1;
+      margin-top: var(--space-6);
+      align-self: start;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+    }
+    .fold-slide__kpis .kpi {
+      border-top: var(--rule-strong);
+      padding-top: var(--space-2);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .fold-slide__kpis .kpi .v {
+      font-feature-settings: "tnum" 1, "lnum" 1;
+      font-weight: var(--font-weight-extralight);
+      font-size: 40px;
+      letter-spacing: -0.01em;
+      line-height: 1;
+      color: var(--color-fg);
+    }
+    .fold-slide__kpis .kpi .l {
+      font-size: 11.5px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--color-gray-500);
+      margin-top: 4px;
+    }
+    .fold-strip {
+      grid-column: 1 / -1;
+      grid-row: 3 / span 1;
+      margin-top: var(--space-5);
+      align-self: start;
+      display: grid;
+      grid-template-columns: 1fr 24px 1fr 24px 1fr;
+      align-items: end;
+      gap: var(--space-3);
+      border-top: var(--rule-soft);
+      border-bottom: var(--rule-soft);
+      padding: var(--space-2) 0;
+    }
+    .fold-strip__step {
+      font-size: 11.5px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--color-gray-500);
+      font-weight: var(--font-weight-medium);
+    }
+    .fold-strip__step b {
+      display: block;
+      color: var(--color-fg-strong);
+      font-weight: var(--font-weight-semibold);
+      font-size: 14px;
+      letter-spacing: 0;
+      text-transform: none;
+      margin-top: 2px;
+    }
+    .fold-strip__arrow {
+      text-align: center;
+      font-size: 22px;
+      font-weight: var(--font-weight-light);
+      color: var(--color-gray-500);
+      line-height: 1;
+      padding-bottom: 2px;
+    }
+    .fold-grid {
+      grid-column: 1 / -1;
+      grid-row: 4 / span 1;
+      margin-top: var(--space-5);
+      align-self: stretch;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-6);
+    }
+    .fold-card {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+      padding-top: var(--space-3);
+      border-top: var(--rule-strong);
+    }
+    .fold-card__period {
+      font-feature-settings: "tnum" 1, "lnum" 1;
+      font-weight: var(--font-weight-extralight);
+      font-size: 44px;
+      line-height: 1;
+      letter-spacing: -0.015em;
+      color: var(--color-fg);
+    }
+    .fold-card__model {
+      font-weight: var(--font-weight-semibold);
+      font-size: 14px;
+      color: var(--color-fg-strong);
+      letter-spacing: 0;
+    }
+    .fold-card__slogan {
+      margin-top: var(--space-2);
+      font-weight: var(--font-weight-bold);
+      font-size: 19px;
+      line-height: 1.18;
+      letter-spacing: -0.005em;
+      color: var(--color-fg-strong);
+      padding-top: var(--space-2);
+      border-top: var(--rule-soft);
+    }
+    .fold-card__body {
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: var(--color-gray-700);
+    }
+    .fold-card__list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .fold-card__list li {
+      position: relative;
+      padding-left: 14px;
+      font-size: 12.5px;
+      line-height: 1.4;
+      color: var(--color-gray-700);
+    }
+    .fold-card__list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 8px;
+      width: 7px;
+      border-top: 1px solid var(--color-black);
+    }
+    .fold-card__list li b {
+      color: var(--color-fg-strong);
+      font-weight: var(--font-weight-semibold);
+    }
+    .fold-card__tag {
+      display: inline-block;
+      margin-top: auto;
+      font-size: 11px;
+      font-weight: var(--font-weight-semibold);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--color-fg-strong);
+      border-top: var(--rule-strong);
+      padding-top: var(--space-2);
+    }
+  </style>
+</head>
+<body>
+  <div class="stage">
+    <section class="slide fold-slide" aria-label="Foldable Brand Arc">
+      <p class="slide__eyebrow"><span class="tag">FOLDABLE BRAND ARC</span><span class="div"></span><span>GALAXY Z · 3-STAGE EVOLUTION · 2021–2026</span></p>
+      <p class="slide__page">No. <b>06</b> / 10</p>
+
+      <header class="fold-slide__title">
+        <h2>접히는 폰을 ‘기계’가 아니라<br>‘문화적 상징물’로 옮긴 5년.</h2>
+        <p>Z 시리즈 마케팅은 ‘내구성 신뢰’ 단계를 거쳐 ‘반란하는 팬덤’으로, 다시 ‘미래 폼팩터 리더십’으로 옮겨갔다. 폴드3/플립3의 방수 등급 소구에서 시작한 라인업이 2025년 트라이폴드와 만나며 카테고리 정의자 위치를 굳혔다.</p>
+      </header>
+
+      <aside class="fold-slide__kpis" aria-label="Z 시리즈 KPI">
+        <div class="kpi">
+          <span class="v mono-num">7<span style="font-size:0.55em;color:var(--color-gray-500);">th</span></span>
+          <span class="l">Generation · Z Fold7 / Flip7 (2025)</span>
+        </div>
+        <div class="kpi">
+          <span class="v mono-num">2<span style="font-size:0.55em;color:var(--color-gray-500);">yrs</span></span>
+          <span class="l">연속 협업 · Maison Margiela 한정 에디션</span>
+        </div>
+        <div class="kpi">
+          <span class="v mono-num">10<span style="font-size:0.55em;color:var(--color-gray-500);">″</span></span>
+          <span class="l">커버 디스플레이 · Galaxy Z TriFold (2025 공개)</span>
+        </div>
+      </aside>
+
+      <nav class="fold-strip" aria-label="3 stage arc">
+        <div class="fold-strip__step">Stage 01<br><b>Durability &amp; Trust</b></div>
+        <div class="fold-strip__arrow">→</div>
+        <div class="fold-strip__step">Stage 02<br><b>Subculture Rebellion</b></div>
+        <div class="fold-strip__arrow">→</div>
+        <div class="fold-strip__step">Stage 03<br><b>Form-Factor Leadership</b></div>
+      </nav>
+
+      <div class="fold-grid">
+        <article class="fold-card">
+          <span class="fold-card__period mono-num">2021<span style="color:var(--color-gray-500);">–</span>22</span>
+          <span class="fold-card__model">Z Fold3 / Flip3 · Z Fold4 / Flip4</span>
+          <h3 class="fold-card__slogan">“Simply Bold.<br>Becoming Absolute.”</h3>
+          <p class="fold-card__body">카테고리 대중화 단계. 접히는 폰의 품질 우려를 차단하고, 패션 스토리텔링으로 ‘기기’를 ‘소장 아이템’으로 옮겼다.</p>
+          <ul class="fold-card__list">
+            <li>폴더블 <b>최초 방수 등급</b> 소구 · 신뢰 마케팅</li>
+            <li>한정판 <b>톰브라운 에디션</b> 완전 판매 신화</li>
+            <li>브라질 <b>폴더블 시계탑 OOH</b> · 브뤼셀 <b>플립4 의자</b> · 일본 수중 촬영</li>
+            <li>대행사 협업: <b>McKinney · 제일기획</b> 호기심 유도 영상</li>
+          </ul>
+          <span class="fold-card__tag">Tag · Durability Era</span>
+        </article>
+
+        <article class="fold-card">
+          <span class="fold-card__period mono-num">2023<span style="color:var(--color-gray-500);">–</span>24</span>
+          <span class="fold-card__model">Z Fold5 / Flip5 · Z Fold6 / Flip6</span>
+          <h3 class="fold-card__slogan">“Join the Flip Side.”</h3>
+          <p class="fold-card__body">전통 폼팩터 반복 구매 세대의 심리적 역동을 파고든 ‘반란 캠페인’. 서브컬처 팬덤과 하이엔드 컬래버가 본격화됐다.</p>
+          <ul class="fold-card__list">
+            <li>공포 영화 <b>‘링’ 패러디</b> 2분 영상 — 글로벌 충격</li>
+            <li>베트남 Gen Z 정의 <b>‘Flip Thinker’</b> · 댄스·그래피티 크루 협업</li>
+            <li>홍콩 <b>Stickyline</b> 페이퍼 아트 콜라보 · 여름 팝업</li>
+            <li>2년 연속 <b>Maison Margiela</b> 유리 마감·작업중 스티치 에디션</li>
+            <li>파리 올림픽 <b>스퀘어 마리니</b> · Benefit <b>‘Flip. Set. Glow.’</b></li>
+          </ul>
+          <span class="fold-card__tag">Tag · Rebellion Era</span>
+        </article>
+
+        <article class="fold-card">
+          <span class="fold-card__period mono-num">2025<span style="color:var(--color-gray-500);">–</span>26</span>
+          <span class="fold-card__model">Z Fold7 / Flip7 / Flip7 FE · Z TriFold</span>
+          <h3 class="fold-card__slogan">“Unfold Ultra · Capture Less, Live More.”</h3>
+          <p class="fold-card__body">고성능 AI와 폼팩터 우월성의 결합. 미국 시장 뮤즈와 유럽 포토그래퍼를 동시에 동원해 ‘세대 간 교차점’ 브랜드로 이동.</p>
+          <ul class="fold-card__list">
+            <li>뮤즈 3인 <b>Doechii · Dylan Efron · Jaden Smith</b> 기용</li>
+            <li><b>Audio Eraser</b> · <b>Generative Edit</b> 일상 운용 시연</li>
+            <li>Tom Craig <b>“Capture Less, Live More”</b> 정서 캠페인</li>
+            <li>업계 최초 <b>10인치 커버 화면</b> 갤럭시 Z TriFold 공개</li>
+            <li>2026 폴드8 라인업: <b>5,000mAh · 45W · Fold8 Wide(4:3)</b></li>
+          </ul>
+          <span class="fold-card__tag">Tag · Form Leadership Era</span>
+        </article>
+      </div>
+
+      <footer class="slide__footer">
+        <span><span class="brand">MK STYLE</span> · MARKET INTELLIGENCE</span>
+        <span>Source · Samsung Newsroom Z3–Z7 · BSI / Shorty Awards · DesignRush</span>
+      </footer>
+    </section>
+  </div>
+</body>
+</html>

@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>05 — AI Marketing Inflection / Feature → Companion → Agent</title>
+  <meta name="description" content="S24·S25·S26 — 갤럭시 AI 마케팅이 ‘기능 출범’에서 ‘에이전틱 동반자’로 이동한 3단계 아크.">
+  <meta property="og:title" content="AI Marketing Inflection — S24 / S25 / S26">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.css">
+  <link rel="stylesheet" href="../assets/css/slides.css">
+  <style>
+    .arc-slide { grid-template-rows: auto auto auto 1fr auto; }
+    .arc-slide__title {
+      grid-column: 1 / span 8;
+      grid-row: 2 / span 1;
+      margin-top: var(--space-6);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+    }
+    .arc-slide__title h2 {
+      font-weight: var(--font-weight-extrabold);
+      font-size: 50px;
+      letter-spacing: -0.012em;
+      line-height: 1.04;
+      color: var(--color-fg-strong);
+      margin: 0;
+    }
+    .arc-slide__title p {
+      font-weight: var(--font-weight-light);
+      font-size: 18px;
+      line-height: 1.5;
+      color: var(--color-gray-700);
+      margin: 0;
+      max-width: 690px;
+    }
+    .arc-slide__kpis {
+      grid-column: 9 / span 4;
+      grid-row: 2 / span 1;
+      margin-top: var(--space-6);
+      align-self: start;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+    }
+    .arc-slide__kpis .kpi {
+      border-top: var(--rule-strong);
+      padding-top: var(--space-2);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .arc-slide__kpis .kpi .v {
+      font-feature-settings: "tnum" 1, "lnum" 1;
+      font-weight: var(--font-weight-extralight);
+      font-size: 40px;
+      letter-spacing: -0.01em;
+      line-height: 1;
+      color: var(--color-fg);
+    }
+    .arc-slide__kpis .kpi .l {
+      font-size: 11.5px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--color-gray-500);
+      margin-top: 4px;
+    }
+    .arc-strip {
+      grid-column: 1 / -1;
+      grid-row: 3 / span 1;
+      margin-top: var(--space-5);
+      align-self: start;
+      display: grid;
+      grid-template-columns: 1fr 24px 1fr 24px 1fr;
+      align-items: end;
+      gap: var(--space-3);
+      border-top: var(--rule-soft);
+      border-bottom: var(--rule-soft);
+      padding: var(--space-2) 0;
+    }
+    .arc-strip__step {
+      font-size: 11.5px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--color-gray-500);
+      font-weight: var(--font-weight-medium);
+    }
+    .arc-strip__step b {
+      display: block;
+      color: var(--color-fg-strong);
+      font-weight: var(--font-weight-semibold);
+      font-size: 14px;
+      letter-spacing: 0;
+      text-transform: none;
+      margin-top: 2px;
+    }
+    .arc-strip__arrow {
+      text-align: center;
+      font-size: 22px;
+      font-weight: var(--font-weight-light);
+      color: var(--color-gray-500);
+      line-height: 1;
+      padding-bottom: 2px;
+    }
+    .timeline {
+      grid-column: 1 / -1;
+      grid-row: 4 / span 1;
+      margin-top: var(--space-5);
+      align-self: stretch;
+    }
+    .timeline__node {
+      padding-right: var(--space-4);
+    }
+    .timeline__detail {
+      list-style: none;
+      padding: 0;
+      margin: var(--space-2) 0 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .timeline__detail li {
+      position: relative;
+      padding-left: 16px;
+      font-size: 13.5px;
+      color: var(--color-gray-700);
+      line-height: 1.4;
+    }
+    .timeline__detail li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 8px;
+      width: 8px;
+      border-top: 1px solid var(--color-black);
+    }
+    .timeline__detail li b {
+      color: var(--color-fg-strong);
+      font-weight: var(--font-weight-semibold);
+    }
+  </style>
+</head>
+<body>
+  <div class="stage">
+    <section class="slide arc-slide" aria-label="AI Marketing Inflection Arc">
+      <p class="slide__eyebrow"><span class="tag">AI MARKETING INFLECTION</span><span class="div"></span><span>S24 → S25 → S26 · 3-STEP ARC</span></p>
+      <p class="slide__page">No. <b>05</b> / 10</p>
+
+      <header class="arc-slide__title">
+        <h2>갤럭시 AI가 ‘기능’이었던 시기는<br>이미 두 세대 전에 끝났다.</h2>
+        <p>S24는 ‘여기에 있다’고 출범시킨 AI가 S25에서 ‘동반자’로, S26에서 ‘대신 행동하는 에이전트’로 옮겨 갔다. 시장 관점에서 보면 마케팅 단위가 ‘카메라 기능 1개’에서 ‘일상의 비서’로 격상된 단계 전이다.</p>
+      </header>
+
+      <aside class="arc-slide__kpis" aria-label="AI 캠페인 KPI 하이라이트">
+        <div class="kpi">
+          <span class="v mono-num">550+</span>
+          <span class="l">드론 · 카나리 워프 야간 각인 (S24, 2024)</span>
+        </div>
+        <div class="kpi">
+          <span class="v mono-num">+40<span style="font-size:0.55em;color:var(--color-gray-500);">%</span></span>
+          <span class="l">NPU 성능 향상 · Snapdragon 8 Elite (S25)</span>
+        </div>
+        <div class="kpi">
+          <span class="v mono-num">3</span>
+          <span class="l">Agentic Solutions · S26 (Now Nudge / Brief / Privacy Display)</span>
+        </div>
+      </aside>
+
+      <nav class="arc-strip" aria-label="AI 마케팅 단계">
+        <div class="arc-strip__step">Step 01<br><b>Feature Launch</b></div>
+        <div class="arc-strip__arrow">→</div>
+        <div class="arc-strip__step">Step 02<br><b>Trusted Companion</b></div>
+        <div class="arc-strip__arrow">→</div>
+        <div class="arc-strip__step">Step 03<br><b>Agentic Phone</b></div>
+      </nav>
+
+      <div class="timeline">
+        <article class="timeline__node">
+          <span class="timeline__year mono-num">2024</span>
+          <span class="timeline__series">Galaxy S24 · 산호세 Unpacked</span>
+          <h3 class="timeline__slogan">“Galaxy AI is here”</h3>
+          <p class="timeline__body">AI를 ‘도착한 시대 신호’로 선포. 모바일 기술 혁신의 축을 칩셋·카메라에서 인공지능으로 옮긴 분기점.</p>
+          <ul class="timeline__detail">
+            <li><b>Live Translate · 서클 투 서치</b> 최초 도입</li>
+            <li><b>런던 카나리 워프</b> 드론 550대 야간 각인 이벤트</li>
+            <li><b>Google</b> 전략 협업으로 언어·검색 장벽 해소 캠페인</li>
+          </ul>
+          <span class="timeline__tag">Tag · Feature Era</span>
+        </article>
+
+        <article class="timeline__node">
+          <span class="timeline__year mono-num">2025</span>
+          <span class="timeline__series">Galaxy S25 · 산호세 Unpacked</span>
+          <h3 class="timeline__slogan">“True AI Companion”</h3>
+          <p class="timeline__body">하드웨어와 AI 엔진의 본격적 일체화. 온디바이스 신뢰 마케팅이 캠페인 중심축으로 이동.</p>
+          <ul class="timeline__detail">
+            <li><b>Snapdragon 8 Elite</b> · NPU +40 / CPU +37 / GPU +30% 향상</li>
+            <li><b>Personal Data Engine</b> + Knox Vault — 사생활 분리 강조</li>
+            <li><b>One UI 7</b> 기반 Gemini 밀착 연계 · Expert RAW Virtual Aperture</li>
+          </ul>
+          <span class="timeline__tag">Tag · Companion Era</span>
+        </article>
+
+        <article class="timeline__node">
+          <span class="timeline__year mono-num">2026</span>
+          <span class="timeline__series">Galaxy S26 · 샌프란시스코 Unpacked</span>
+          <h3 class="timeline__slogan">“The Most Intuitive Galaxy AI Phone Yet”</h3>
+          <p class="timeline__body">AI가 메뉴 뒤로 ‘숨어버린’ 단계. 에이전틱 AI가 사용자 행동을 예측해 먼저 제안하는 비서형 기기로 포지셔닝.</p>
+          <ul class="timeline__detail">
+            <li><b>Now Nudge · Now Brief</b> — 행동 예측형 큐레이션</li>
+            <li>모바일 업계 최초 <b>Privacy Display</b> 광학 시야 제어</li>
+            <li><b>Gemini 3</b> · Snapdragon 8 Elite Gen 5 · mDNIe 제휴 인프라</li>
+          </ul>
+          <span class="timeline__tag">Tag · Agentic Era</span>
+        </article>
+      </div>
+
+      <footer class="slide__footer">
+        <span><span class="brand">MK STYLE</span> · MARKET INTELLIGENCE</span>
+        <span>Source · Samsung Global Newsroom · Galaxy Unpacked 2024–2026</span>
+      </footer>
+    </section>
+  </div>
+</body>
+</html>
